@@ -2,27 +2,27 @@
 class Opsctl < Formula
   desc "Command-line tool for the contracts of an operations platform"
   homepage "https://github.com/nesops/opsctl-releases"
-  version "1.0.1769"
+  version "1.0.1784"
 
   on_macos do
     on_arm do
-      url "https://github.com/nesops/opsctl-releases/releases/download/opsctl-v1.0.1769/opsctl_1.0.1769_darwin_arm64.tar.gz"
-      sha256 "83c07e3e95ff5bd9d37c0b4221f4e46017fff954c0809dbfb4c1e0a46c2cd96b"
+      url "https://github.com/nesops/opsctl-releases/releases/download/opsctl-v1.0.1784/opsctl_1.0.1784_darwin_arm64.tar.gz"
+      sha256 "cee1952ed9f521f136eb86dcae9191e383bf77d522029d22db6bc5815450ff95"
     end
     on_intel do
-      url "https://github.com/nesops/opsctl-releases/releases/download/opsctl-v1.0.1769/opsctl_1.0.1769_darwin_amd64.tar.gz"
-      sha256 "87d1d2093ae56a26c1596a760ac74d1aa7a2b52294ab565ab51ee7b10986f34b"
+      url "https://github.com/nesops/opsctl-releases/releases/download/opsctl-v1.0.1784/opsctl_1.0.1784_darwin_amd64.tar.gz"
+      sha256 "0d887ac51199813d4ef21bc000a29ab8f4ba0b698880edeba47621d448312732"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nesops/opsctl-releases/releases/download/opsctl-v1.0.1769/opsctl_1.0.1769_linux_arm64.tar.gz"
-      sha256 "6417cf41e0dbba1f7105a8b95c43a94694bf521c8e4b03f6244ba8e46ceec6dd"
+      url "https://github.com/nesops/opsctl-releases/releases/download/opsctl-v1.0.1784/opsctl_1.0.1784_linux_arm64.tar.gz"
+      sha256 "163705eff39d05ef3e1090458bda162864a8ba69361f1c8b2e7b5bdc781cdbe1"
     end
     on_intel do
-      url "https://github.com/nesops/opsctl-releases/releases/download/opsctl-v1.0.1769/opsctl_1.0.1769_linux_amd64.tar.gz"
-      sha256 "a63e05f168cf549dd5086b1449f9999a800095d16e82ae6d5ed8e2ebe84d2a76"
+      url "https://github.com/nesops/opsctl-releases/releases/download/opsctl-v1.0.1784/opsctl_1.0.1784_linux_amd64.tar.gz"
+      sha256 "3cad9dd133ce470aaefecc6d14392b1ed03778902660d63f28cb7e3e39b2b265"
     end
   end
 
